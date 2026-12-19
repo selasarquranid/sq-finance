@@ -3,7 +3,7 @@
    - manifest & ikon: simpanan dulu
    - huruf Google: disimpan saat pertama dimuat, lalu dipakai dari simpanan
    - permintaan ke Apps Script (script.google.com / script.googleusercontent.com) TIDAK PERNAH disimpan */
-const VERSI = 'sqf-v1.3';
+const VERSI = 'sqf-v1.4';
 const INTI = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 const HURUF = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap';
 
